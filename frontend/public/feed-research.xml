@@ -4,7 +4,7 @@
   <link href="https://ai-race-news.pages.dev/research" rel="alternate"/>
   <link href="https://ai-race-news.pages.dev/feed-research.xml" rel="self" type="application/atom+xml"/>
   <id>https://ai-race-news.pages.dev/research/</id>
-  <updated>2026-11-30T20:58:58Z</updated>
+  <updated>2026-12-01T09:51:12Z</updated>
   <entry>
     <title>Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method</title>
     <link href="https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/" rel="alternate"/>
@@ -13,6 +13,27 @@
     <summary type="text">Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now WorldLeague says powerful AI systems are beginning to get good at general-purpose robotics:…Once AI systems are generally good at robots, the singularity will really get going…Researchers with the National University of Singapore have built […]</summary>
     <author><name>Jack Clark</name></author>
     <category term="robotics"/>
+    <category term="research"/>
+  </entry>
+  <entry>
+    <title>General-purpose Medical Dense Prediction via Visual In-context Learning</title>
+    <link href="https://arxiv.org/abs/2611.41825v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2611.41825v1</id>
+    <updated>2026-11-30T18:29:14Z</updated>
+    <summary type="text">We explore how to make medical vision models generalizable across diverse tasks and scenarios by introducing a General-purpose Medical Dense Prediction (GMDP) task. Inspired by recent advances in in-context learning (ICL) from NLP, we propose a Generalist Registration-Aware In-context Learner (GRAIL), which leverages the spatial similarity of paired medical images to infer targets through visual c</summary>
+    <author><name>Haofeng Zhang</name></author>
+    <category term="llm"/>
+    <category term="research"/>
+  </entry>
+  <entry>
+    <title>Scaling Mixture-of-Experts Image Generators with Better Representations</title>
+    <link href="https://arxiv.org/abs/2611.41781v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2611.41781v1</id>
+    <updated>2026-11-30T18:14:03Z</updated>
+    <summary type="text">Sparse mixture-of-experts (MoE) architectures let language models grow to trillions of parameters while activating only 3-10% of them per token. Visual generators have not followed: most state-of-the-art models remain dense, and when experts are added while each token activates the same number of them, the gains eventually plateau. We call this the Sparsity Ceiling. The experts remain utilized, so</summary>
+    <author><name>Haithem Turki</name></author>
+    <category term="computer-vision"/>
+    <category term="llm"/>
     <category term="research"/>
   </entry>
   <entry>
@@ -44,36 +65,5 @@
     <author><name>Jiajun Wu</name></author>
     <category term="research"/>
     <category term="llm"/>
-  </entry>
-  <entry>
-    <title>Tracking Any Point with Agentic Visual Reasoning</title>
-    <link href="https://arxiv.org/abs/2611.34943v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2611.34943v1</id>
-    <updated>2026-11-25T18:59:58Z</updated>
-    <summary type="text">A general-purpose Vision-Language Model (VLM) has surpassed expert vision models in many domains such as object detection and video recognition. However, point correspondence is known to be challenging for VLMs since it goes beyond object-level recognition: it requires pixel-level localization of the same physical surface point across observations, even when appearance changes or the point disappe</summary>
-    <author><name>Zezhou Cheng</name></author>
-    <category term="research"/>
-    <category term="computer-vision"/>
-    <category term="agents"/>
-    <category term="llm"/>
-  </entry>
-  <entry>
-    <title>FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation</title>
-    <link href="https://arxiv.org/abs/2611.34884v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2611.34884v1</id>
-    <updated>2026-11-25T18:40:47Z</updated>
-    <summary type="text">Dexterity is, at its core, finger-level control, yet existing dexterous manipulation and human-object interaction (HOI) generation methods rarely let one specify how an interaction is performed: five-fingered hands are often reduced to grippers, or finger usage is copied from individual human demonstrations. We present FineDex, a framework that makes finger-level intent both expressible and execut</summary>
-    <author><name>Yilun Du</name></author>
-    <category term="research"/>
-    <category term="robotics"/>
-  </entry>
-  <entry>
-    <title>Diffusion Steering via Adaptive Reward Estimation and Resampling</title>
-    <link href="https://arxiv.org/abs/2611.34839v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2611.34839v1</id>
-    <updated>2026-11-25T18:18:51Z</updated>
-    <summary type="text">Text-to-image diffusion models can generate images that satisfy complex prompts, yet often produce images that omit requested objects, attributes, or relationships. We ask if models can more reliably generate text-aligned images by redistributing probability toward their more successful outcomes. We propose TrailMix, a training-free method that uses the base model's distribution of possible outcom</summary>
-    <author><name>Akbar Rafiey</name></author>
-    <category term="research"/>
   </entry>
 </feed>
