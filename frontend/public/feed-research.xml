@@ -4,7 +4,38 @@
   <link href="https://ai-race-news.pages.dev/research" rel="alternate"/>
   <link href="https://ai-race-news.pages.dev/feed-research.xml" rel="self" type="application/atom+xml"/>
   <id>https://ai-race-news.pages.dev/research/</id>
-  <updated>2026-12-02T07:41:57Z</updated>
+  <updated>2026-12-03T09:59:22Z</updated>
+  <entry>
+    <title>LoP3R: Long Sequence Panoramic 3D Reconstruction</title>
+    <link href="https://arxiv.org/abs/2612.04356v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.04356v1</id>
+    <updated>2026-12-02T18:59:43Z</updated>
+    <summary type="text">Panoramic cameras capture the full $360^\circ$ surroundings in a single shot, allowing large environments to be scanned efficiently as long panoramic sequences. Existing methods reconstruct such sequences by projecting each panorama into perspective views and processing them in short chunks with feed-forward geometry transformers. However, they either ignore the fact that views from the same panor</summary>
+    <author><name>Seungryong Kim</name></author>
+    <category term="llm"/>
+    <category term="research"/>
+  </entry>
+  <entry>
+    <title>TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction</title>
+    <link href="https://arxiv.org/abs/2612.04347v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.04347v1</id>
+    <updated>2026-12-02T18:58:20Z</updated>
+    <summary type="text">Feed-forward reconstruction of urban driving scenes must aggregate synchronized multi-camera observations over long temporal horizons while preserving moving traffic participants. Existing methods often rely on global cross-view attention, whose quadratic cost becomes prohibitive for long driving clips. We present TTT-Drive, a local-to-global framework tailored to this structure: views synchronize</summary>
+    <author><name>Chunhua Shen</name></author>
+    <category term="robotics"/>
+    <category term="research"/>
+  </entry>
+  <entry>
+    <title>Native Autoregressive Few-step Video Diffusion Model</title>
+    <link href="https://arxiv.org/abs/2612.04334v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.04334v1</id>
+    <updated>2026-12-02T18:53:54Z</updated>
+    <summary type="text">We study whether we can train a native autoregressive video generation model without bidirectional pretraining. Video is a causal visual representation for temporal evolution, yet the common practice of training autoregressive video generators starts from a bidirectional pretrained model, requiring an additional ODE-init stage to bridge the gap between bidirectional and AR models, yielding subopti</summary>
+    <author><name>Xihui Liu</name></author>
+    <category term="product-launch"/>
+    <category term="computer-vision"/>
+    <category term="research"/>
+  </entry>
   <entry>
     <title>Frontier Notes From an AI Research Scientist Dr. Mithra K</title>
     <link href="https://hackernoon.com/frontier-notes-from-an-ai-research-scientist-dr-mithra-k?source=rss" rel="alternate"/>
@@ -43,35 +74,5 @@
     <category term="computer-vision"/>
     <category term="llm"/>
     <category term="research"/>
-  </entry>
-  <entry>
-    <title>From Marginal Tail Risk to Forward Regime Signals: Modeling BTC-ETH Co-Crash Dynamics with Torch</title>
-    <link href="https://www.r-bloggers.com/2026/11/from-marginal-tail-risk-to-forward-regime-signals-modeling-btc-eth-co-crash-dynamics-with-torch/" rel="alternate"/>
-    <id>https://www.r-bloggers.com/2026/11/from-marginal-tail-risk-to-forward-regime-signals-modeling-btc-eth-co-crash-dynamics-with-torch/</id>
-    <updated>2026-11-30T13:20:56Z</updated>
-    <summary type="text">In quantitative cryptocurrency risk management, measuring single-asset downside volatility is rarely enough. During market stress, Bitcoin (BTC) and Ethereum (ETH) exhibit strong lower-tail dependence—meaning extreme drawdowns tend to occur simultaneously rather than independently. Building upon the joint tail risk modeling framework introduced in [arXiv:2611.28524v1], which combines conditional m</summary>
-    <author><name>Selcuk Disci</name></author>
-    <category term="research"/>
-  </entry>
-  <entry>
-    <title>CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation</title>
-    <link href="https://arxiv.org/abs/2611.37948v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2611.37948v1</id>
-    <updated>2026-11-27T18:59:03Z</updated>
-    <summary type="text">Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple, general-purpose VLA architecture can go through effective supervision and pretraining. We present C</summary>
-    <author><name>Jiaolong Yang</name></author>
-    <category term="research"/>
-    <category term="robotics"/>
-    <category term="llm"/>
-  </entry>
-  <entry>
-    <title>Neurosymbolic disaster assessment from satellite imagery</title>
-    <link href="https://arxiv.org/abs/2611.37905v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2611.37905v1</id>
-    <updated>2026-11-27T18:47:03Z</updated>
-    <summary type="text">After disasters, responders use satellite imagery to quickly assess damage and guide response at scale. As priorities evolve, they need timely answers about affected areas, such as how many homes were destroyed or the density of blocked roads. Yet answering these questions accurately and efficiently remains challenging. Here, we introduce SIREN, a neurosymbolic framework that predicts properties o</summary>
-    <author><name>Jiajun Wu</name></author>
-    <category term="research"/>
-    <category term="llm"/>
   </entry>
 </feed>
