@@ -4,7 +4,38 @@
   <link href="https://ai-race-news.pages.dev/research" rel="alternate"/>
   <link href="https://ai-race-news.pages.dev/feed-research.xml" rel="self" type="application/atom+xml"/>
   <id>https://ai-race-news.pages.dev/research/</id>
-  <updated>2026-12-03T09:59:22Z</updated>
+  <updated>2026-12-04T07:06:36Z</updated>
+  <entry>
+    <title>Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours</title>
+    <link href="https://arxiv.org/abs/2612.06312v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.06312v1</id>
+    <updated>2026-12-03T18:59:23Z</updated>
+    <summary type="text">Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we </summary>
+    <author><name>Ismini Lourentzou</name></author>
+    <category term="research"/>
+    <category term="open-source"/>
+    <category term="hardware"/>
+  </entry>
+  <entry>
+    <title>Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning</title>
+    <link href="https://arxiv.org/abs/2612.06293v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.06293v1</id>
+    <updated>2026-12-03T18:56:49Z</updated>
+    <summary type="text">Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happened was physically plausible. A person could answer such questions from a clip that shows only the objects, with everything else blanked out. Is that enough for a video language model (VLM), and if not,</summary>
+    <author><name>Iro Laina</name></author>
+    <category term="research"/>
+    <category term="llm"/>
+  </entry>
+  <entry>
+    <title>CADRoom3D: One Image, Shared Geometry, Structured Rooms</title>
+    <link href="https://arxiv.org/abs/2612.06233v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.06233v1</id>
+    <updated>2026-12-03T18:34:32Z</updated>
+    <summary type="text">CADRoom3D recovers CAD objects and room structure from a single image in a feed-forward manner. The result is a compact 3D representation of the scene in the image. Using shared scene-wide geometric features, CADRoom3D performs object-normalized pose regression and produces CAD retrieval embeddings and plane sets. Lightweight heads sit on top of a feed-forward geometry transformer that serves as t</summary>
+    <author><name>Benjamin Busam</name></author>
+    <category term="research"/>
+    <category term="llm"/>
+  </entry>
   <entry>
     <title>LoP3R: Long Sequence Panoramic 3D Reconstruction</title>
     <link href="https://arxiv.org/abs/2612.04356v1" rel="alternate"/>
@@ -43,36 +74,5 @@
     <updated>2026-12-01T22:04:09Z</updated>
     <summary type="text">Mithra K is an independent researcher and expert in wireless communications with 20+ peer-reviewed publications and 230+ citations. She uses AI to make 5G/6G networks smarter - predicting beams and blockages and building digital-twin models of radio environments. Her antenna research is widely cited, her network-security paper was a Top-10 finalist for the Women in 6G Best Research Paper Award, an</summary>
     <author><name>Mithra K</name></author>
-  </entry>
-  <entry>
-    <title>Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method</title>
-    <link href="https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/" rel="alternate"/>
-    <id>https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/</id>
-    <updated>2026-11-30T13:31:36Z</updated>
-    <summary type="text">Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now WorldLeague says powerful AI systems are beginning to get good at general-purpose robotics:…Once AI systems are generally good at robots, the singularity will really get going…Researchers with the National University of Singapore have built […]</summary>
-    <author><name>Jack Clark</name></author>
-    <category term="robotics"/>
-    <category term="research"/>
-  </entry>
-  <entry>
-    <title>General-purpose Medical Dense Prediction via Visual In-context Learning</title>
-    <link href="https://arxiv.org/abs/2611.41825v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2611.41825v1</id>
-    <updated>2026-11-30T18:29:14Z</updated>
-    <summary type="text">We explore how to make medical vision models generalizable across diverse tasks and scenarios by introducing a General-purpose Medical Dense Prediction (GMDP) task. Inspired by recent advances in in-context learning (ICL) from NLP, we propose a Generalist Registration-Aware In-context Learner (GRAIL), which leverages the spatial similarity of paired medical images to infer targets through visual c</summary>
-    <author><name>Haofeng Zhang</name></author>
-    <category term="llm"/>
-    <category term="research"/>
-  </entry>
-  <entry>
-    <title>Scaling Mixture-of-Experts Image Generators with Better Representations</title>
-    <link href="https://arxiv.org/abs/2611.41781v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2611.41781v1</id>
-    <updated>2026-11-30T18:14:03Z</updated>
-    <summary type="text">Sparse mixture-of-experts (MoE) architectures let language models grow to trillions of parameters while activating only 3-10% of them per token. Visual generators have not followed: most state-of-the-art models remain dense, and when experts are added while each token activates the same number of them, the gains eventually plateau. We call this the Sparsity Ceiling. The experts remain utilized, so</summary>
-    <author><name>Haithem Turki</name></author>
-    <category term="computer-vision"/>
-    <category term="llm"/>
-    <category term="research"/>
   </entry>
 </feed>
