@@ -4,7 +4,16 @@
   <link href="https://ai-race-news.pages.dev/research" rel="alternate"/>
   <link href="https://ai-race-news.pages.dev/feed-research.xml" rel="self" type="application/atom+xml"/>
   <id>https://ai-race-news.pages.dev/research/</id>
-  <updated>2026-12-08T16:24:04Z</updated>
+  <updated>2026-12-09T02:22:19Z</updated>
+  <entry>
+    <title>UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation</title>
+    <link href="https://arxiv.org/abs/2612.12298v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.12298v1</id>
+    <updated>2026-12-08T01:33:13Z</updated>
+    <summary type="text">Embodied agents use gestures while speaking and listening, and thus require online motion generation conditioned only on the observed speech. However, existing methods often leak future information through their speech encoding and motion decoding. A bidirectional encoder, such as HuBERT, run over the whole window, gives every frame access to later speech despite a causal mask, and a symmetric mot</summary>
+    <author><name>A K M Mahbubur Rahman</name></author>
+    <category term="research"/>
+  </entry>
   <entry>
     <title>Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI</title>
     <link href="https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/" rel="alternate"/>
@@ -42,15 +51,5 @@
     <author><name>Maxell Agustin Aguiran</name></author>
     <category term="research"/>
     <category term="data"/>
-  </entry>
-  <entry>
-    <title>Beyond Pixels: Grounding Video World Models with State-Centric Information</title>
-    <link href="https://arxiv.org/abs/2612.07837v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2612.07837v1</id>
-    <updated>2026-12-04T17:17:02Z</updated>
-    <summary type="text">Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only. Many state-of-the-art world models rely on off-the-shelf VAE encoders of text-to-video generative models, thus inheriting from their ad-hoc latent space, which is also hard to interpret or contr</summary>
-    <author><name>Amelie Royer</name></author>
-    <category term="research"/>
-    <category term="robotics"/>
   </entry>
 </feed>
