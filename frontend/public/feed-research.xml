@@ -4,7 +4,16 @@
   <link href="https://ai-race-news.pages.dev/research" rel="alternate"/>
   <link href="https://ai-race-news.pages.dev/feed-research.xml" rel="self" type="application/atom+xml"/>
   <id>https://ai-race-news.pages.dev/research/</id>
-  <updated>2026-12-09T16:09:50Z</updated>
+  <updated>2026-12-10T06:38:23Z</updated>
+  <entry>
+    <title>Princeton, Sierra and DeepMind Alumni Raise $9M as Curium Exits Stealth</title>
+    <link href="https://analyticsindiamag.com/ai-news/princeton-sierra-and-deepmind-alumni-raise-9m-as-curium-exits-stealth" rel="alternate"/>
+    <id>https://analyticsindiamag.com/ai-news/princeton-sierra-and-deepmind-alumni-raise-9m-as-curium-exits-stealth</id>
+    <updated>2026-12-10T06:35:42Z</updated>
+    <summary type="text">A 2023 Princeton research paper co-authored by the founders suggests that optimised content could improve a source’s visibility in AI-generated answers by up to</summary>
+    <author><name>Ridhika Basnet</name></author>
+    <category term="llm"/>
+  </entry>
   <entry>
     <title>[AINews] Nano Banana 3: Editability is All You Need</title>
     <link href="https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/" rel="alternate"/>
@@ -12,6 +21,46 @@
     <updated>2026-12-09T12:07:44Z</updated>
     <summary type="text">December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop</summary>
     <author><name>swyx .ai</name></author>
+  </entry>
+  <entry>
+    <title>Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics</title>
+    <link href="https://arxiv.org/abs/2612.15420v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.15420v1</id>
+    <updated>2026-12-09T18:22:17Z</updated>
+    <summary type="text">Robots that harvest or monitor fruits must consider the visibility of the fruits and occlusions caused by leaves. Although this problem has inherent geometric symmetries, existing learned models do not explicitly exploit them. We analyze how respecting these symmetries affects not only prediction consistency but also the architectural complexity. We show that, with an appropriate geometric represe</summary>
+    <author><name>Maren Bennewitz</name></author>
+    <category term="robotics"/>
+    <category term="research"/>
+  </entry>
+  <entry>
+    <title>Aion: Unified 4D Reconstruction, Tracking, and Forecasting in Continuous Time</title>
+    <link href="https://arxiv.org/abs/2612.15409v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.15409v1</id>
+    <updated>2026-12-09T18:15:00Z</updated>
+    <summary type="text">The world evolves continuously, yet geometry foundation models reconstruct it only at the instants their input frames were captured, leaving the motion between and beyond them unmodeled. We present Aion, which encodes timestamped RGB frames into a global, continuous-time 4D scene representation. Queried at, between, or beyond the input frames, it locates any observed point at any time by modeling </summary>
+    <author><name>Matthew Brown</name></author>
+    <category term="research"/>
+    <category term="llm"/>
+  </entry>
+  <entry>
+    <title>Robust Open Vocabulary Anomaly Segmentation Across Domain and Semantic Shifts</title>
+    <link href="https://arxiv.org/abs/2612.15289v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.15289v1</id>
+    <updated>2026-12-09T16:51:45Z</updated>
+    <summary type="text">The ability to instantaneously adapt out-of-distribution segmentation models to entirely new domains at inference time remains a critical bottleneck for robust computer vision. Current state-of-the-art methods require extensive retraining when deployed in distinct settings and struggle significantly with domain generalization, particularly under class-specific subpopulation shifts (such as encount</summary>
+    <author><name>Federico Tombari</name></author>
+    <category term="research"/>
+    <category term="computer-vision"/>
+  </entry>
+  <entry>
+    <title>What's in a Sign Token? Designing Motion Tokens for Multilingual Sign Language Generation</title>
+    <link href="https://arxiv.org/abs/2612.15280v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.15280v1</id>
+    <updated>2026-12-09T16:44:42Z</updated>
+    <summary type="text">Token-based Sign Language Generation (SLG) translates text into discrete codes of 3D sign motion with a language model, so the tokens bound what it can sign. Detailed tokens keep the handshapes and facial expressions that carry meaning but are hard to predict from text, whereas coarse tokens are easy to predict but lose this detail. We argue that a good sign token is not the one that reconstructs </summary>
+    <author><name>Richard Bowden</name></author>
+    <category term="research"/>
+    <category term="llm"/>
   </entry>
   <entry>
     <title>UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation</title>
@@ -39,15 +88,5 @@
     <summary type="text">4D composition places subjects from image and video references in a shared scene and controls their motion and the camera. Existing methods address these tasks with separate models. We observe that a pretrained video model renders reference appearance well but often struggles to match each region of a guidance video to the correct reference. Building on this observation, we introduce WorldBind, a </summary>
     <author><name>Anand Bhattad</name></author>
     <category term="research"/>
-  </entry>
-  <entry>
-    <title>OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling</title>
-    <link href="https://arxiv.org/abs/2612.09231v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2612.09231v1</id>
-    <updated>2026-12-05T22:58:43Z</updated>
-    <summary type="text">The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable. We present OmniDiMM, an any-to-any foundation model trained on diverse 3D incl</summary>
-    <author><name>Amir Zamir</name></author>
-    <category term="research"/>
-    <category term="llm"/>
   </entry>
 </feed>
