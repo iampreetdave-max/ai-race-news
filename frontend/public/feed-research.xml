@@ -4,7 +4,17 @@
   <link href="https://ai-race-news.pages.dev/research" rel="alternate"/>
   <link href="https://ai-race-news.pages.dev/feed-research.xml" rel="self" type="application/atom+xml"/>
   <id>https://ai-race-news.pages.dev/research/</id>
-  <updated>2026-12-14T04:14:15Z</updated>
+  <updated>2026-12-14T22:06:50Z</updated>
+  <entry>
+    <title>Small model edits can remove AI refusal behavior, but a training-based defense persists</title>
+    <link href="https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/" rel="alternate"/>
+    <id>https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/</id>
+    <updated>2026-12-14T17:01:03Z</updated>
+    <summary type="text">The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the existing approaches tested. The results point to AI safeguards that can remain resilient even when ref</summary>
+    <author><name>Mark Russinovich</name></author>
+    <category term="research"/>
+    <category term="regulation"/>
+  </entry>
   <entry>
     <title>Researchers found that video games like Tetris can hinder AI cyberattacks</title>
     <link href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/" rel="alternate"/>
@@ -80,45 +90,5 @@
     <updated>2026-12-11T17:23:54Z</updated>
     <summary type="text">Readers respond to articles on the threats posed by artificial intelligence systems and the urgent need for regulationJonathan Freedland is right to argue that artificial intelligence needs safeguards comparable to those governing medicines, aviation and nuclear technology (Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them, 4 Decembe</summary>
     <author><name>Guardian Staff</name></author>
-  </entry>
-  <entry>
-    <title>Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics</title>
-    <link href="https://arxiv.org/abs/2612.15420v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2612.15420v1</id>
-    <updated>2026-12-09T18:22:17Z</updated>
-    <summary type="text">Robots that harvest or monitor fruits must consider the visibility of the fruits and occlusions caused by leaves. Although this problem has inherent geometric symmetries, existing learned models do not explicitly exploit them. We analyze how respecting these symmetries affects not only prediction consistency but also the architectural complexity. We show that, with an appropriate geometric represe</summary>
-    <author><name>Maren Bennewitz</name></author>
-    <category term="robotics"/>
-    <category term="research"/>
-  </entry>
-  <entry>
-    <title>Aion: Unified 4D Reconstruction, Tracking, and Forecasting in Continuous Time</title>
-    <link href="https://arxiv.org/abs/2612.15409v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2612.15409v1</id>
-    <updated>2026-12-09T18:15:00Z</updated>
-    <summary type="text">The world evolves continuously, yet geometry foundation models reconstruct it only at the instants their input frames were captured, leaving the motion between and beyond them unmodeled. We present Aion, which encodes timestamped RGB frames into a global, continuous-time 4D scene representation. Queried at, between, or beyond the input frames, it locates any observed point at any time by modeling </summary>
-    <author><name>Matthew Brown</name></author>
-    <category term="research"/>
-    <category term="llm"/>
-  </entry>
-  <entry>
-    <title>Robust Open Vocabulary Anomaly Segmentation Across Domain and Semantic Shifts</title>
-    <link href="https://arxiv.org/abs/2612.15289v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2612.15289v1</id>
-    <updated>2026-12-09T16:51:45Z</updated>
-    <summary type="text">The ability to instantaneously adapt out-of-distribution segmentation models to entirely new domains at inference time remains a critical bottleneck for robust computer vision. Current state-of-the-art methods require extensive retraining when deployed in distinct settings and struggle significantly with domain generalization, particularly under class-specific subpopulation shifts (such as encount</summary>
-    <author><name>Federico Tombari</name></author>
-    <category term="research"/>
-    <category term="computer-vision"/>
-  </entry>
-  <entry>
-    <title>What's in a Sign Token? Designing Motion Tokens for Multilingual Sign Language Generation</title>
-    <link href="https://arxiv.org/abs/2612.15280v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2612.15280v1</id>
-    <updated>2026-12-09T16:44:42Z</updated>
-    <summary type="text">Token-based Sign Language Generation (SLG) translates text into discrete codes of 3D sign motion with a language model, so the tokens bound what it can sign. Detailed tokens keep the handshapes and facial expressions that carry meaning but are hard to predict from text, whereas coarse tokens are easy to predict but lose this detail. We argue that a good sign token is not the one that reconstructs </summary>
-    <author><name>Richard Bowden</name></author>
-    <category term="research"/>
-    <category term="llm"/>
   </entry>
 </feed>
