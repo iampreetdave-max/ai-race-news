@@ -4,7 +4,7 @@
   <link href="https://ai-race-news.pages.dev/research" rel="alternate"/>
   <link href="https://ai-race-news.pages.dev/feed-research.xml" rel="self" type="application/atom+xml"/>
   <id>https://ai-race-news.pages.dev/research/</id>
-  <updated>2026-12-15T16:31:50Z</updated>
+  <updated>2026-12-16T07:55:41Z</updated>
   <entry>
     <title>Small model edits can remove AI refusal behavior, but a training-based defense persists</title>
     <link href="https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/" rel="alternate"/>
@@ -14,6 +14,28 @@
     <author><name>Mark Russinovich</name></author>
     <category term="research"/>
     <category term="regulation"/>
+  </entry>
+  <entry>
+    <title>BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget</title>
+    <link href="https://arxiv.org/abs/2612.25139v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.25139v1</id>
+    <updated>2026-12-15T18:58:23Z</updated>
+    <summary type="text">Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We propose BanDiT (Budget-adaptive nested DiT), which makes a pretrained DiT elastic while keeping its weig</summary>
+    <author><name>Cees G. M. Snoek</name></author>
+    <category term="research"/>
+    <category term="llm"/>
+    <category term="computer-vision"/>
+  </entry>
+  <entry>
+    <title>When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation</title>
+    <link href="https://arxiv.org/abs/2612.24920v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.24920v1</id>
+    <updated>2026-12-15T17:20:41Z</updated>
+    <summary type="text">Earth Observation (EO) uses satellite and aerial imagery to monitor the Earth's surface, supporting critical applications in infrastructure, agriculture, and climate change. As governments and industry scale EO pipelines, reliable automation has become essential. Yet, current Vision-Language Models are limited to coarse-grained perception, struggling to execute the precise, multi-step reasoning re</summary>
+    <author><name>Gaurav Kumar Nayak</name></author>
+    <category term="agents"/>
+    <category term="research"/>
+    <category term="llm"/>
   </entry>
   <entry>
     <title>Reins: Agentic Autonomous Driving</title>
@@ -53,45 +75,5 @@
     <author><name>Matthias Bastian</name></author>
     <category term="research"/>
     <category term="llm"/>
-  </entry>
-  <entry>
-    <title>Action-Conditioned Video World Model as a Generalist Robotic Data Platform</title>
-    <link href="https://arxiv.org/abs/2612.18985v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2612.18985v1</id>
-    <updated>2026-12-11T18:42:05Z</updated>
-    <summary type="text">A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view to guide both arms. Each audited H-pack pairs the complete generated clip with its original commanded</summary>
-    <author><name>Xihui Liu</name></author>
-    <category term="research"/>
-    <category term="robotics"/>
-  </entry>
-  <entry>
-    <title>MOD-ISP: A Modular, Open, and Differentiable Image Signal Processor</title>
-    <link href="https://arxiv.org/abs/2612.18891v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2612.18891v1</id>
-    <updated>2026-12-11T17:35:17Z</updated>
-    <summary type="text">Image signal processors (ISPs) convert raw sensor data into images for display. AI-driven workflows require a software ISP that complies with the Digital Negative (DNG) specification and is modular, open-source, differentiable, and high-throughput. However, existing software ISPs provide only a subset of these properties. We present MOD-ISP, a 17-stage DNG-compliant ISP in PyTorch that is modular,</summary>
-    <author><name>Michael S. Brown</name></author>
-    <category term="hardware"/>
-    <category term="open-source"/>
-    <category term="research"/>
-  </entry>
-  <entry>
-    <title>MALiBU3D: A Multitask Aerial LiDAR Benchmark for Large-Scale 3D Scene Understanding</title>
-    <link href="https://arxiv.org/abs/2612.18889v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2612.18889v1</id>
-    <updated>2026-12-11T17:34:30Z</updated>
-    <summary type="text">We introduce MALiBU3D, a large-scale multitask benchmark spanning 2,213 km$^2$ across metropolitan France and comprising 59.5 billion LiDAR points, each annotated for five tasks: land-cover segmentation, forest-cover segmentation, natural-habitat distribution estimation, road-network prediction, and elevation regression. We benchmark six established 3D architectures across these tasks, and investi</summary>
-    <author><name>Damien Robert</name></author>
-    <category term="llm"/>
-    <category term="research"/>
-  </entry>
-  <entry>
-    <title>Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry</title>
-    <link href="https://arxiv.org/abs/2612.18840v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2612.18840v1</id>
-    <updated>2026-12-11T17:06:57Z</updated>
-    <summary type="text">We present Dash3R and Dash3R-Bench, a training and evaluation recipe and benchmark to extend visual odometry to in-the-wild dashcam video, where neither training labels nor evaluation ground truth exist. The Dash3R model is a feed-forward metric visual odometry model trained jointly on pose-labeled driving data and 24M unlabeled dashcam clips. Dash3R performs latent-action world modeling over DINO</summary>
-    <author><name>Matthew Brown</name></author>
-    <category term="research"/>
   </entry>
 </feed>
