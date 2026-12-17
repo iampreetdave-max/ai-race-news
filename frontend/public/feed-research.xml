@@ -4,7 +4,7 @@
   <link href="https://ai-race-news.pages.dev/research" rel="alternate"/>
   <link href="https://ai-race-news.pages.dev/feed-research.xml" rel="self" type="application/atom+xml"/>
   <id>https://ai-race-news.pages.dev/research/</id>
-  <updated>2026-12-17T00:48:03Z</updated>
+  <updated>2026-12-17T06:58:50Z</updated>
   <entry>
     <title>ChatGPT and Claude often keep using personal details after agreeing to forget them</title>
     <link href="https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/" rel="alternate"/>
@@ -12,6 +12,44 @@
     <updated>2026-12-16T11:42:54Z</updated>
     <summary type="text">Using a benchmark called MemCtrl, researchers found that ChatGPT and Claude failed to honor requests to delete personal data in 40 to 65 percent of cases. In one test, ChatGPT filled out forms using 16 of the 24 details it had been asked to forget. The problem has less to do with the models themselves than with how chatbots store and retrieve memories across chats. The article ChatGPT and Claude o</summary>
     <author><name>Jonathan Kemper</name></author>
+    <category term="research"/>
+    <category term="llm"/>
+  </entry>
+  <entry>
+    <title>Cardea: Learning How Much Robot Policies Should Rely on Imagination</title>
+    <link href="https://arxiv.org/abs/2612.27229v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.27229v1</id>
+    <updated>2026-12-16T18:59:53Z</updated>
+    <summary type="text">Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the imagined future in each state. An imagination gate scales the attention from action t</summary>
+    <author><name>Chuang Gan</name></author>
+    <category term="research"/>
+  </entry>
+  <entry>
+    <title>LidarCity: LiDAR Simulation in a Procedurally Generated World</title>
+    <link href="https://arxiv.org/abs/2612.27206v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.27206v1</id>
+    <updated>2026-12-16T18:55:19Z</updated>
+    <summary type="text">We present LidarCity, a novel approach for LiDAR generation that harnesses frontier LLMs to automatically construct procedural simulators. Existing approaches to LiDAR generation typically rely on end-to-end generative models, which require large training budgets, extensive tuning, and have unclear failure modes. In contrast, LidarCity uses LLM agents to tune a procedural generator, which then cre</summary>
+    <author><name>Vlas Zyrianov</name></author>
+    <category term="research"/>
+    <category term="robotics"/>
+  </entry>
+  <entry>
+    <title>SSUP3R: Geometric 3D Vision That Surpasses Its Supervision</title>
+    <link href="https://arxiv.org/abs/2612.27153v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.27153v1</id>
+    <updated>2026-12-16T18:36:31Z</updated>
+    <summary type="text">We present a novel method for 3D reconstruction, which lifts image features into dense 3D pointmaps and two-view correspondences without relying on 3D ground truth, known camera intrinsics, or pre-trained 3D networks. To achieve this, we distill a self-calibrating multi-view solver operating on self-supervised 2D vision features into a two-view 3D reconstruction network. We further feed the traine</summary>
+    <author><name>Maks Ovsjanikov</name></author>
+    <category term="research"/>
+  </entry>
+  <entry>
+    <title>OccSum: Occurrence-Based Keyframe Selection for Video Summarization</title>
+    <link href="https://arxiv.org/abs/2612.27054v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.27054v1</id>
+    <updated>2026-12-16T17:50:03Z</updated>
+    <summary type="text">Video summarization seeks compact keyframes that retain content and temporal organization across a video. We introduce OccSum, a training-free framework that constructs reusable video memory to organize video scenes and extract keyframes for downstream question answering. Two-stage HDBSCAN groups frozen visual descriptors without prescribing the cluster count. Temporal decomposition then forms occ</summary>
+    <author><name>Anke Schmeink</name></author>
     <category term="research"/>
     <category term="llm"/>
   </entry>
@@ -66,24 +104,5 @@
     <summary type="text">We propose ANCHORS, a novel framework that reintroduces explicit matching supervision into unpaired image-to-image translation. To overcome the limitations of indirect constraints like cycle-consistency, ANCHORS establishes explicit feature-space correspondences through two synergistic objectives: Anchored Feature Alignment, which dynamically identifies analogous semantic regions for target adapta</summary>
     <author><name>Paul Hongsuck Seo</name></author>
     <category term="research"/>
-  </entry>
-  <entry>
-    <title>Researchers found that video games like Tetris can hinder AI cyberattacks</title>
-    <link href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/" rel="alternate"/>
-    <id>https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/</id>
-    <updated>2026-12-13T15:00:00Z</updated>
-    <summary type="text">Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.</summary>
-    <author><name>Anthony Ha</name></author>
-    <category term="research"/>
-  </entry>
-  <entry>
-    <title>OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds</title>
-    <link href="https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/" rel="alternate"/>
-    <id>https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/</id>
-    <updated>2026-12-12T12:20:45Z</updated>
-    <summary type="text">OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv. Researchers analyzed 1,950 supplier relationships and found that an outage or data tampering at a company like Scale AI could affect several competing developers at once. The supply network also splits along national lines into US and Chinese clusters. Th</summary>
-    <author><name>Matthias Bastian</name></author>
-    <category term="research"/>
-    <category term="llm"/>
   </entry>
 </feed>
