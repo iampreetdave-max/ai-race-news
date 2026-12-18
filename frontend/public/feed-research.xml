@@ -4,7 +4,7 @@
   <link href="https://ai-race-news.pages.dev/research" rel="alternate"/>
   <link href="https://ai-race-news.pages.dev/feed-research.xml" rel="self" type="application/atom+xml"/>
   <id>https://ai-race-news.pages.dev/research/</id>
-  <updated>2026-12-17T23:27:15Z</updated>
+  <updated>2026-12-18T04:39:50Z</updated>
   <entry>
     <title>Israeli Spyware Firm Used AI to Hack WeChat Users, Report Says</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-17/israeli-spyware-firm-used-ai-to-hack-wechat-users-report-says" rel="alternate"/>
@@ -13,6 +13,34 @@
     <summary type="text">Israeli firm Candiru used AI tools to exploit a security vulnerability in Tencent Holdings Ltd.’s ubiquitous WeChat messaging and social media app, researchers found, in one of the first known instances of artificial intelligence being deployed by spyware companies.</summary>
     <author><name>Mark Anderson and Ryan Gallagher</name></author>
     <category term="research"/>
+  </entry>
+  <entry>
+    <title>FedHVLN: Bridging Heterogeneous Models for Federated Vision-Language Navigation</title>
+    <link href="https://arxiv.org/abs/2612.28974v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.28974v1</id>
+    <updated>2026-12-17T15:49:36Z</updated>
+    <summary type="text">Federated vision-language navigation (VLN) trains agents from private environments, but averaging native models requires matching parameter shapes. We introduce FedHVLN, which shares compatible language-side modules while retaining each client's navigator. Four stages train a human-instruction encoder and transformation, a federated Speaker that turns local route context into pseudo-instructions, </summary>
+    <author><name>Yong Wang</name></author>
+    <category term="research"/>
+  </entry>
+  <entry>
+    <title>Overcoming Replay in Online Continual Self-Supervised Learning via Multi-Patch Representations</title>
+    <link href="https://arxiv.org/abs/2612.28898v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.28898v1</id>
+    <updated>2026-12-17T15:16:09Z</updated>
+    <summary type="text">Online Continual Learning methods train a model on a non-stationary data stream in a single pass, with access to only a few examples at each step. To mitigate catastrophic forgetting in this setting, most approaches rely on replay strategies. However, in applications with strict privacy regulations the usage of replay is forbidden. To address this limitation, we propose Continual MultiPatches (CMP</summary>
+    <author><name>Antonio Carta</name></author>
+    <category term="research"/>
+  </entry>
+  <entry>
+    <title>MoM: Metric World Mapping on Maps</title>
+    <link href="https://arxiv.org/abs/2612.28885v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.28885v1</id>
+    <updated>2026-12-17T15:11:02Z</updated>
+    <summary type="text">Large-scale localization and mapping with monocular SLAM inherently suffers from accumulated drift and scale ambiguity without loop closures, while localization against pre-built 3D maps is prohibitively expensive to scale. In this paper, we introduce MoM, a framework that leverages standard-definition 2D street maps as a universal geometric and metric prior to ground 3D reconstruction. At its cor</summary>
+    <author><name>Eric Brachmann</name></author>
+    <category term="research"/>
+    <category term="llm"/>
   </entry>
   <entry>
     <title>Freehand vs. Codex: The $25-Per-Failure Break-Even for Agent Harnesses</title>
@@ -93,16 +121,5 @@
     <category term="research"/>
     <category term="llm"/>
     <category term="computer-vision"/>
-  </entry>
-  <entry>
-    <title>When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation</title>
-    <link href="https://arxiv.org/abs/2612.24920v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2612.24920v1</id>
-    <updated>2026-12-15T17:20:41Z</updated>
-    <summary type="text">Earth Observation (EO) uses satellite and aerial imagery to monitor the Earth's surface, supporting critical applications in infrastructure, agriculture, and climate change. As governments and industry scale EO pipelines, reliable automation has become essential. Yet, current Vision-Language Models are limited to coarse-grained perception, struggling to execute the precise, multi-step reasoning re</summary>
-    <author><name>Gaurav Kumar Nayak</name></author>
-    <category term="agents"/>
-    <category term="research"/>
-    <category term="llm"/>
   </entry>
 </feed>
