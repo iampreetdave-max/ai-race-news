@@ -4,7 +4,7 @@
   <link href="https://ai-race-news.pages.dev/research" rel="alternate"/>
   <link href="https://ai-race-news.pages.dev/feed-research.xml" rel="self" type="application/atom+xml"/>
   <id>https://ai-race-news.pages.dev/research/</id>
-  <updated>2026-12-18T04:39:50Z</updated>
+  <updated>2026-12-18T11:00:42Z</updated>
   <entry>
     <title>Israeli Spyware Firm Used AI to Hack WeChat Users, Report Says</title>
     <link href="https://www.bloomberg.com/news/articles/2026-12-17/israeli-spyware-firm-used-ai-to-hack-wechat-users-report-says" rel="alternate"/>
@@ -13,6 +13,26 @@
     <summary type="text">Israeli firm Candiru used AI tools to exploit a security vulnerability in Tencent Holdings Ltd.’s ubiquitous WeChat messaging and social media app, researchers found, in one of the first known instances of artificial intelligence being deployed by spyware companies.</summary>
     <author><name>Mark Anderson and Ryan Gallagher</name></author>
     <category term="research"/>
+  </entry>
+  <entry>
+    <title>OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation</title>
+    <link href="https://arxiv.org/abs/2612.29445v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.29445v1</id>
+    <updated>2026-12-17T18:59:57Z</updated>
+    <summary type="text">Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects involved in another. For example, a scene depicting &quot;smoke rising from an incense stic</summary>
+    <author><name>Pinar Yanardag</name></author>
+    <category term="research"/>
+    <category term="computer-vision"/>
+  </entry>
+  <entry>
+    <title>LatentSurflo: Generative Model of Consistent 3D Surface Flows</title>
+    <link href="https://arxiv.org/abs/2612.29386v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.29386v1</id>
+    <updated>2026-12-17T18:50:09Z</updated>
+    <summary type="text">We introduce LatentSurflo, a feed-forward model that reconstructs complete and sharp 3D scenes, unseen parts included, from one or more unposed images. LatentSurflo models a distribution over surface distributions via two coupled flow-matching models. First, conditioned on the input images, a latent flow generates a scene latent describing one coherent, plausible 3D scene, resolving geometric unce</summary>
+    <author><name>Angjoo Kanazawa</name></author>
+    <category term="research"/>
+    <category term="llm"/>
   </entry>
   <entry>
     <title>FedHVLN: Bridging Heterogeneous Models for Federated Vision-Language Navigation</title>
@@ -100,26 +120,5 @@
     <author><name>Anke Schmeink</name></author>
     <category term="research"/>
     <category term="llm"/>
-  </entry>
-  <entry>
-    <title>Small model edits can remove AI refusal behavior, but a training-based defense persists</title>
-    <link href="https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/" rel="alternate"/>
-    <id>https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/</id>
-    <updated>2026-12-14T17:01:03Z</updated>
-    <summary type="text">The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the existing approaches tested. The results point to AI safeguards that can remain resilient even when ref</summary>
-    <author><name>Mark Russinovich</name></author>
-    <category term="research"/>
-    <category term="regulation"/>
-  </entry>
-  <entry>
-    <title>BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget</title>
-    <link href="https://arxiv.org/abs/2612.25139v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2612.25139v1</id>
-    <updated>2026-12-15T18:58:23Z</updated>
-    <summary type="text">Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We propose BanDiT (Budget-adaptive nested DiT), which makes a pretrained DiT elastic while keeping its weig</summary>
-    <author><name>Cees G. M. Snoek</name></author>
-    <category term="research"/>
-    <category term="llm"/>
-    <category term="computer-vision"/>
   </entry>
 </feed>
