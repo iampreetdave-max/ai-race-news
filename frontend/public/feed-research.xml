@@ -4,7 +4,47 @@
   <link href="https://ai-race-news.pages.dev/research" rel="alternate"/>
   <link href="https://ai-race-news.pages.dev/feed-research.xml" rel="self" type="application/atom+xml"/>
   <id>https://ai-race-news.pages.dev/research/</id>
-  <updated>2026-12-24T00:02:34Z</updated>
+  <updated>2026-12-24T07:11:14Z</updated>
+  <entry>
+    <title>When the Data Pipeline Decides the Architecture: A Controlled Study of Mask Conditioning for Dermoscopic Lesion Classification</title>
+    <link href="https://arxiv.org/abs/2612.39584v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.39584v1</id>
+    <updated>2026-12-23T17:35:03Z</updated>
+    <summary type="text">Segmentation-then-classification is a common medical-imaging pipeline, justified in dermoscopy by a documented failure mode: classifiers latch onto background skin, rulers and ink marks instead of the lesion. A predicted mask should suppress those cues, yet the evidence is thin: few mechanisms, single runs, in-distribution data only. We compare twelve ResNet50 configurations: an image-only baselin</summary>
+    <author><name>Kamilla Gazizullina</name></author>
+    <category term="research"/>
+    <category term="data"/>
+  </entry>
+  <entry>
+    <title>When Where Obscures What: Positional Shortcuts in Masked Image Modeling</title>
+    <link href="https://arxiv.org/abs/2612.39544v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.39544v1</id>
+    <updated>2026-12-23T17:17:35Z</updated>
+    <summary type="text">Masked image modeling trains visual representations by predicting teacher features at hidden patch locations, but absolute position offers a shortcut that does not require visual content. We show that this shortcut shapes prototype assignments in state-of-the-art self-supervised learning paradigms and influences how the prototype vocabulary is learned. To address this, we introduce a training-time</summary>
+    <author><name>Adín Ramírez Rivera</name></author>
+    <category term="research"/>
+  </entry>
+  <entry>
+    <title>Variational Imaging with Total Deep Variation: A Foundational Regularizer for Inverse Problems</title>
+    <link href="https://arxiv.org/abs/2612.39524v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.39524v1</id>
+    <updated>2026-12-23T17:07:48Z</updated>
+    <summary type="text">Recent reconstruction foundation models such as RAM solve many inverse problems with one feed-forward network, but their objective is implicit and tied to the training operators. Explicit learned regularizers work with any forward model but have lagged behind in performance. We close this gap by extending total deep variation (TDV) to a noise-conditioned smooth energy model and train it on denoisi</summary>
+    <author><name>Sebastian Neumayer</name></author>
+    <category term="research"/>
+    <category term="llm"/>
+  </entry>
+  <entry>
+    <title>BevGAN: Generative Fisheye Cross-View Transformers</title>
+    <link href="https://arxiv.org/abs/2612.39462v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.39462v1</id>
+    <updated>2026-12-23T16:31:57Z</updated>
+    <summary type="text">Current parking assistance and monitoring systems synthesize Bird Eye View (BEV) images to improve drivers visibility. These BEV images are created using a popular perspective transform called Inverse Perspective Mapping (IPM), which projects pixels of surround-view images captured by onboard fisheye cameras onto a flat plane. However, IPM faces challenges in accurately representing objects with v</summary>
+    <author><name>Xavier Perrotton</name></author>
+    <category term="computer-vision"/>
+    <category term="research"/>
+    <category term="llm"/>
+  </entry>
   <entry>
     <title>ConvNets Beat Transformers in Parameter-Matched Looped Vision Models</title>
     <link href="https://arxiv.org/abs/2612.37755v1" rel="alternate"/>
