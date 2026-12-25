@@ -4,7 +4,17 @@
   <link href="https://ai-race-news.pages.dev/research" rel="alternate"/>
   <link href="https://ai-race-news.pages.dev/feed-research.xml" rel="self" type="application/atom+xml"/>
   <id>https://ai-race-news.pages.dev/research/</id>
-  <updated>2026-12-25T02:16:36Z</updated>
+  <updated>2026-12-25T10:01:17Z</updated>
+  <entry>
+    <title>VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?</title>
+    <link href="https://arxiv.org/abs/2612.41416v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.41416v1</id>
+    <updated>2026-12-24T18:50:09Z</updated>
+    <summary type="text">Video generation and editing models now take text, reference images, and source videos as input, yet benchmarks still judge each output in isolation. Many instructions instead define a relation: a no-op should change nothing, a repeated edit should add nothing, an undo should restore the start, and edits to different objects should commute. We introduce VideoGEAR, which tests six algebraic laws (I</summary>
+    <author><name>Janibul Bashir</name></author>
+    <category term="computer-vision"/>
+    <category term="research"/>
+  </entry>
   <entry>
     <title>When the Data Pipeline Decides the Architecture: A Controlled Study of Mask Conditioning for Dermoscopic Lesion Classification</title>
     <link href="https://arxiv.org/abs/2612.39584v1" rel="alternate"/>
@@ -82,34 +92,6 @@
     <summary type="text">Recently, significant progress has been made in video super-resolution (VSR) based on Diffusion Transformer (DiT) architectures. In audio-driven &quot;talking-head&quot; videos, the precise reconstruction of fine facial structures is crucial; however, conventional video super-resolution methods often leave the mouth and teeth regions appearing blurry. In this paper, we introduce AvatarSR, a streaming video </summary>
     <author><name>Yingping Cui</name></author>
     <category term="llm"/>
-    <category term="research"/>
-  </entry>
-  <entry>
-    <title>Atlas: Persistent Spatial Memory for Map-Grounded World Generation</title>
-    <link href="https://arxiv.org/abs/2612.35528v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2612.35528v1</id>
-    <updated>2026-12-21T18:59:59Z</updated>
-    <summary type="text">Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than w</summary>
-    <author><name>Jesse Allardice</name></author>
-    <category term="research"/>
-  </entry>
-  <entry>
-    <title>One Object, Many Forms: Equivariant Object Representations in Vision Foundation Models via Post-Training</title>
-    <link href="https://arxiv.org/abs/2612.35491v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2612.35491v1</id>
-    <updated>2026-12-21T18:54:12Z</updated>
-    <summary type="text">Vision foundation models trained via self-supervised learning learn powerful semantic representations, yet their robustness to spatial and contextual changes in objects remains poorly understood. In this work, we study foundation model equivariance under object identity-preserving transformations (IP transformations) - operations that alter an object's 3D position, orientation, background, or scen</summary>
-    <author><name>R. Venkatesh Babu</name></author>
-    <category term="llm"/>
-    <category term="research"/>
-  </entry>
-  <entry>
-    <title>OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild</title>
-    <link href="https://arxiv.org/abs/2612.35372v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2612.35372v1</id>
-    <updated>2026-12-21T18:05:17Z</updated>
-    <summary type="text">Active speaker detection (ASD) determines speaking activity from pre-extracted face tracks, while active speaker localization (ASL) additionally locates speakers through a cascaded detection, tracking, and classification pipeline. We present OmniSpeak, a unified framework that jointly localizes visible speakers and predicts their speaking activity directly from full-frame video. Building on the ob</summary>
-    <author><name>Andrew Zisserman</name></author>
     <category term="research"/>
   </entry>
 </feed>
