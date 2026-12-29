@@ -4,7 +4,7 @@
   <link href="https://ai-race-news.pages.dev/research" rel="alternate"/>
   <link href="https://ai-race-news.pages.dev/feed-research.xml" rel="self" type="application/atom+xml"/>
   <id>https://ai-race-news.pages.dev/research/</id>
-  <updated>2026-12-29T07:58:06Z</updated>
+  <updated>2026-12-29T16:25:25Z</updated>
   <entry>
     <title>AI agents and AI-assisted peer reviews are standardizing statistical methods across science</title>
     <link href="https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/" rel="alternate"/>
@@ -14,6 +14,35 @@
     <author><name>Manuel Uth</name></author>
     <category term="research"/>
     <category term="agents"/>
+  </entry>
+  <entry>
+    <title>VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos</title>
+    <link href="https://arxiv.org/abs/2612.45341v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.45341v1</id>
+    <updated>2026-12-28T18:40:53Z</updated>
+    <summary type="text">We present VAMANA4D, a feed-forward 4D Gaussian splatting method that converts an unposed casual video into a compact representation averaging 4.3MB (16Mbps). Existing methods face a trade-off. Per-scene optimization produces high-quality results but takes several minutes to hours, while feed-forward methods are fast but produce large representations that are difficult to store and stream. To brid</summary>
+    <author><name>Jia-Bin Huang</name></author>
+    <category term="research"/>
+  </entry>
+  <entry>
+    <title>Probabilistic Reasoning Over Visual Evidence for Compositional VQA</title>
+    <link href="https://arxiv.org/abs/2612.45335v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.45335v1</id>
+    <updated>2026-12-28T18:35:53Z</updated>
+    <summary type="text">Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers. Methods that execute a program to answer a question make hard decisions on each perception, discarding its uncertainty, while methods that keep perceptions uncertain follow a fixed evidence collection strategy. We introduce PROVE (Proba</summary>
+    <author><name>Tianyi Zhang</name></author>
+    <category term="research"/>
+    <category term="llm"/>
+  </entry>
+  <entry>
+    <title>Low-Data Visual Adaptation with Strong Full Fine-Tuning and Ensembling Baselines</title>
+    <link href="https://arxiv.org/abs/2612.45329v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.45329v1</id>
+    <updated>2026-12-28T18:34:11Z</updated>
+    <summary type="text">Vision foundation models adapted using parameter-efficient fine-tuning (PEFT) have been reported to outperform conventional full fine-tuning (FFT) baselines on low-data benchmarks such as VTAB-1K. This has been attributed to overfitting caused by tuning all parameters of a model on limited data, a problem thought to be avoided by PEFT's restriction on trainable parameters acting as an implicit reg</summary>
+    <author><name>Hassan Ismail</name></author>
+    <category term="research"/>
+    <category term="llm"/>
   </entry>
   <entry>
     <title>Easier to Read, Easier to Draw: Selectively Shaping Generative Latent Space with Vision-Language Supervision</title>
@@ -44,45 +73,5 @@
     <author><name>Janibul Bashir</name></author>
     <category term="computer-vision"/>
     <category term="research"/>
-  </entry>
-  <entry>
-    <title>When the Data Pipeline Decides the Architecture: A Controlled Study of Mask Conditioning for Dermoscopic Lesion Classification</title>
-    <link href="https://arxiv.org/abs/2612.39584v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2612.39584v1</id>
-    <updated>2026-12-23T17:35:03Z</updated>
-    <summary type="text">Segmentation-then-classification is a common medical-imaging pipeline, justified in dermoscopy by a documented failure mode: classifiers latch onto background skin, rulers and ink marks instead of the lesion. A predicted mask should suppress those cues, yet the evidence is thin: few mechanisms, single runs, in-distribution data only. We compare twelve ResNet50 configurations: an image-only baselin</summary>
-    <author><name>Kamilla Gazizullina</name></author>
-    <category term="research"/>
-    <category term="data"/>
-  </entry>
-  <entry>
-    <title>When Where Obscures What: Positional Shortcuts in Masked Image Modeling</title>
-    <link href="https://arxiv.org/abs/2612.39544v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2612.39544v1</id>
-    <updated>2026-12-23T17:17:35Z</updated>
-    <summary type="text">Masked image modeling trains visual representations by predicting teacher features at hidden patch locations, but absolute position offers a shortcut that does not require visual content. We show that this shortcut shapes prototype assignments in state-of-the-art self-supervised learning paradigms and influences how the prototype vocabulary is learned. To address this, we introduce a training-time</summary>
-    <author><name>Adín Ramírez Rivera</name></author>
-    <category term="research"/>
-  </entry>
-  <entry>
-    <title>Variational Imaging with Total Deep Variation: A Foundational Regularizer for Inverse Problems</title>
-    <link href="https://arxiv.org/abs/2612.39524v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2612.39524v1</id>
-    <updated>2026-12-23T17:07:48Z</updated>
-    <summary type="text">Recent reconstruction foundation models such as RAM solve many inverse problems with one feed-forward network, but their objective is implicit and tied to the training operators. Explicit learned regularizers work with any forward model but have lagged behind in performance. We close this gap by extending total deep variation (TDV) to a noise-conditioned smooth energy model and train it on denoisi</summary>
-    <author><name>Sebastian Neumayer</name></author>
-    <category term="research"/>
-    <category term="llm"/>
-  </entry>
-  <entry>
-    <title>BevGAN: Generative Fisheye Cross-View Transformers</title>
-    <link href="https://arxiv.org/abs/2612.39462v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2612.39462v1</id>
-    <updated>2026-12-23T16:31:57Z</updated>
-    <summary type="text">Current parking assistance and monitoring systems synthesize Bird Eye View (BEV) images to improve drivers visibility. These BEV images are created using a popular perspective transform called Inverse Perspective Mapping (IPM), which projects pixels of surround-view images captured by onboard fisheye cameras onto a flat plane. However, IPM faces challenges in accurately representing objects with v</summary>
-    <author><name>Xavier Perrotton</name></author>
-    <category term="computer-vision"/>
-    <category term="research"/>
-    <category term="llm"/>
   </entry>
 </feed>
