@@ -4,7 +4,28 @@
   <link href="https://ai-race-news.pages.dev/research" rel="alternate"/>
   <link href="https://ai-race-news.pages.dev/feed-research.xml" rel="self" type="application/atom+xml"/>
   <id>https://ai-race-news.pages.dev/research/</id>
-  <updated>2026-12-30T03:22:47Z</updated>
+  <updated>2026-12-30T11:39:37Z</updated>
+  <entry>
+    <title>PixelWorld: Physically Consistent Video Generation with Pixel Programming</title>
+    <link href="https://arxiv.org/abs/2612.47147v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.47147v1</id>
+    <updated>2026-12-29T18:44:12Z</updated>
+    <summary type="text">Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical </summary>
+    <author><name>Weiyang Liu</name></author>
+    <category term="research"/>
+    <category term="computer-vision"/>
+    <category term="llm"/>
+  </entry>
+  <entry>
+    <title>SnapBack: Sharp Object Boundaries without Retraining the Depth Model</title>
+    <link href="https://arxiv.org/abs/2612.47022v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.47022v1</id>
+    <updated>2026-12-29T17:43:42Z</updated>
+    <summary type="text">Predicted depth maps are often blurred at object boundaries, especially at the low resolution common in multi-view models and robotics. In 3D, the pixels there float between an object and its background. Designing a model for sharp boundaries helps only that model, and existing refiners mainly address single-image models. We observe that a blurred map often still contains the depths of both surfac</summary>
+    <author><name>Minhyeok Lee</name></author>
+    <category term="robotics"/>
+    <category term="research"/>
+  </entry>
   <entry>
     <title>DiTQ: Timestep-Aware Rotation-Efficient Diffusion Transformers Quantization</title>
     <link href="https://arxiv.org/abs/2612.46383v1" rel="alternate"/>
