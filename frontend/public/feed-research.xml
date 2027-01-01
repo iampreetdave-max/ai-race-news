@@ -4,7 +4,38 @@
   <link href="https://ai-race-news.pages.dev/research" rel="alternate"/>
   <link href="https://ai-race-news.pages.dev/feed-research.xml" rel="self" type="application/atom+xml"/>
   <id>https://ai-race-news.pages.dev/research/</id>
-  <updated>2026-12-31T22:31:46Z</updated>
+  <updated>2027-01-01T03:37:43Z</updated>
+  <entry>
+    <title>When to Resize, When to Prune? Training-Free Visual Token Compression via Rate-Distortion Routing and On-Manifold Selection</title>
+    <link href="https://arxiv.org/abs/2612.49553v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.49553v1</id>
+    <updated>2026-12-31T01:42:49Z</updated>
+    <summary type="text">Dynamic-resolution vision-language models (VLMs) preserve fine detail through thousands of 2D rotary visual tokens, incurring quadratic vision-encoding and prefill costs. Yet recent audits expose a resizing paradox: at matched token budgets, simple pixel resizing often outperforms training-free pruners and mergers on dense scenes, while failing on tight-budget charts and ultra-high-resolution visu</summary>
+    <author><name>Rui Peng</name></author>
+    <category term="llm"/>
+    <category term="research"/>
+  </entry>
+  <entry>
+    <title>PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning</title>
+    <link href="https://arxiv.org/abs/2612.49350v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.49350v1</id>
+    <updated>2026-12-30T20:57:41Z</updated>
+    <summary type="text">DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view, reusing one grid of teacher patch targets for both. In the masked view, the student encodes only visible pat</summary>
+    <author><name>Michela Antonelli</name></author>
+    <category term="research"/>
+    <category term="hardware"/>
+  </entry>
+  <entry>
+    <title>ASTER: Interaction Pretraining for Video World Simulator</title>
+    <link href="https://arxiv.org/abs/2612.49319v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.49319v1</id>
+    <updated>2026-12-30T20:26:11Z</updated>
+    <summary type="text">A video world simulator should capture what an action alters across a scene, not merely how the acting body moves. While robot teleoperation, human video, and physics engines offer abundant physical interactions, their disparate action formats have hindered unified training. We present ASTER, an 8B video world simulator that trains jointly on 13 robot, human, and simulated datasets via a single mo</summary>
+    <author><name>Kaichun Mo</name></author>
+    <category term="llm"/>
+    <category term="research"/>
+    <category term="robotics"/>
+  </entry>
   <entry>
     <title>Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception</title>
     <link href="https://arxiv.org/abs/2612.49116v1" rel="alternate"/>
