@@ -4,7 +4,16 @@
   <link href="https://ai-race-news.pages.dev/research" rel="alternate"/>
   <link href="https://ai-race-news.pages.dev/feed-research.xml" rel="self" type="application/atom+xml"/>
   <id>https://ai-race-news.pages.dev/research/</id>
-  <updated>2027-01-01T03:37:43Z</updated>
+  <updated>2027-01-01T12:21:18Z</updated>
+  <entry>
+    <title>Revisiting spherical SIFT</title>
+    <link href="https://arxiv.org/abs/2612.50864v1" rel="alternate"/>
+    <id>https://arxiv.org/abs/2612.50864v1</id>
+    <updated>2026-12-31T16:46:20Z</updated>
+    <summary type="text">Matching points between $360^\circ$ panoramas is the first step of 3D reconstruction from them. The convenient way is to run ordinary SIFT on the panorama, but near its top and bottom, where the image is stretched, almost all matches are lost once the camera tilts. Conventional spherical adaptations of SIFT are designed to avoid this, though we find experimentally that an established one still los</summary>
+    <author><name>Kei Ishikawa</name></author>
+    <category term="research"/>
+  </entry>
   <entry>
     <title>When to Resize, When to Prune? Training-Free Visual Token Compression via Rate-Distortion Routing and On-Manifold Selection</title>
     <link href="https://arxiv.org/abs/2612.49553v1" rel="alternate"/>
@@ -57,17 +66,6 @@
     <category term="llm"/>
     <category term="research"/>
     <category term="product-launch"/>
-  </entry>
-  <entry>
-    <title>PixelWorld: Physically Consistent Video Generation with Pixel Programming</title>
-    <link href="https://arxiv.org/abs/2612.47147v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2612.47147v1</id>
-    <updated>2026-12-29T18:44:12Z</updated>
-    <summary type="text">Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical </summary>
-    <author><name>Weiyang Liu</name></author>
-    <category term="research"/>
-    <category term="computer-vision"/>
-    <category term="llm"/>
   </entry>
   <entry>
     <title>SnapBack: Sharp Object Boundaries without Retraining the Depth Model</title>
@@ -156,25 +154,5 @@
     <author><name>Hassan Ismail</name></author>
     <category term="research"/>
     <category term="llm"/>
-  </entry>
-  <entry>
-    <title>Easier to Read, Easier to Draw: Selectively Shaping Generative Latent Space with Vision-Language Supervision</title>
-    <link href="https://arxiv.org/abs/2612.44530v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2612.44530v1</id>
-    <updated>2026-12-28T09:12:47Z</updated>
-    <summary type="text">The latent space of a VAE is crucial for diffusion model convergence. Existing methods seek to facilitate downstream diffusion training by enhancing latent semantics, but fail to incorporate rich semantic supervision while preserving reconstruction fidelity. In this paper, we find that supervision from a vision-language model (VLM) can not only provide a better balance between semantic supervision</summary>
-    <author><name>Jie Tang</name></author>
-    <category term="llm"/>
-    <category term="computer-vision"/>
-    <category term="research"/>
-  </entry>
-  <entry>
-    <title>Gravity-Anchored Tilt Correction: A Plug-in Layer that Suppresses Height Drift in LiDAR-Inertial Odometry</title>
-    <link href="https://arxiv.org/abs/2612.44508v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2612.44508v1</id>
-    <updated>2026-12-28T08:52:21Z</updated>
-    <summary type="text">Height is the weakest coordinate of LiDAR-inertial odometry on the road. The estimated trajectory slowly tilts away from the horizontal, the map preserves the tilt, and after a few kilometres the height is wrong by tens of metres. The inertial sensor inside the estimator does not prevent this, because a tilted map and a biased accelerometer explain the same measurements. The earlier work LEVEL (ar</summary>
-    <author><name>Guoqing Chen</name></author>
-    <category term="research"/>
   </entry>
 </feed>

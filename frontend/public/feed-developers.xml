@@ -4,7 +4,17 @@
   <link href="https://ai-race-news.pages.dev/developers" rel="alternate"/>
   <link href="https://ai-race-news.pages.dev/feed-developers.xml" rel="self" type="application/atom+xml"/>
   <id>https://ai-race-news.pages.dev/developers/</id>
-  <updated>2027-01-01T03:37:43Z</updated>
+  <updated>2027-01-01T12:21:18Z</updated>
+  <entry>
+    <title>OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs</title>
+    <link href="https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/" rel="alternate"/>
+    <id>https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/</id>
+    <updated>2027-01-01T09:01:47Z</updated>
+    <summary type="text">OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the feature, but after mocking Anthropic, the company now looks just as bad. The article OpenAI's desktop app kept sending </summary>
+    <author><name>Matthias Bastian</name></author>
+    <category term="llm"/>
+    <category term="data"/>
+  </entry>
   <entry>
     <title>SpaceX Tried to Train Grok on 1 Mn Claude Coding Examples: Report</title>
     <link href="https://analyticsindiamag.com/ai-news/spacex-targeted-1-million-claude-coding-examples-to-train-grok-before-halting-at-100000-report" rel="alternate"/>
@@ -76,42 +86,5 @@
     <updated>2026-12-29T10:09:09Z</updated>
     <summary type="text">Surgical vision encoders are commonly pretrained with self-supervision or with the narration of surgical lectures, and they are judged on benchmarks with labels from many patients. There, it is enough that the features contain the needed information; with labels from a few patients, the information also has to be easy to read out. We analyse which information dominates the features of 11 encoders </summary>
     <author><name>Shan Lin</name></author>
-  </entry>
-  <entry>
-    <title>Blue-Decide-2B: A Single-Pass Decision Model for Multi-Question Warehouse CCTV Monitoring</title>
-    <link href="https://arxiv.org/abs/2612.44581v1" rel="alternate"/>
-    <id>https://arxiv.org/abs/2612.44581v1</id>
-    <updated>2026-12-28T10:04:16Z</updated>
-    <summary type="text">Warehouse video monitoring can be cast as a fixed checklist of yes/no questions asked about every short event: is anyone standing on cargo, is a box being thrown, is a pallet jack in use. Small vision-language models (VLMs) are usually fine-tuned to answer such checklists as generated text. We build Blue-Decide-2B, a single-pass decision model on Qwen3.5-2B, a hybrid Gated DeltaNet/attention VLM: </summary>
-    <author><name>Nishant Sinha</name></author>
-    <category term="llm"/>
-  </entry>
-  <entry>
-    <title>Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more</title>
-    <link href="https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/" rel="alternate"/>
-    <id>https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/</id>
-    <updated>2026-12-27T06:28:19Z</updated>
-    <summary type="text">We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each. The post Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more appeared first on MarkTechPost.</summary>
-    <author><name>Asif Razzaq</name></author>
-    <category term="llm"/>
-  </entry>
-  <entry>
-    <title>Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot</title>
-    <link href="https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/" rel="alternate"/>
-    <id>https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/</id>
-    <updated>2026-12-28T18:54:02Z</updated>
-    <summary type="text">OpenAI Group PBC recently made artificial intelligence news not with a new model but by launching Skydive, an AI agent fast enough to watch. Though the news made a lot of headlines, it’s important to understand what Skydive is good for and what it’s not. The short version is that Skydive is a new interface […] The post Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot appeared </summary>
-    <author><name>Zeus Kerravala</name></author>
-    <category term="llm"/>
-    <category term="agents"/>
-  </entry>
-  <entry>
-    <title>CLAUDE.md, Skill, Subagent or Prompt? I Gave Claude the Same Rules 6 Ways and Measured</title>
-    <link href="https://hackernoon.com/claudemd-skill-subagent-or-prompt-i-gave-claude-the-same-rules-6-ways-and-measured?source=rss" rel="alternate"/>
-    <id>https://hackernoon.com/claudemd-skill-subagent-or-prompt-i-gave-claude-the-same-rules-6-ways-and-measured?source=rss</id>
-    <updated>2026-12-28T00:29:59Z</updated>
-    <summary type="text">I put one 5-step migration procedure and one always-on coding rule into CLAUDE.md, a skill, a subagent, the prompt, a CLAUDE.md + skill split, and nowhere, then ran 72 headless Claude Code sessions. Every place got the procedure right (30/30 Sonnet runs); with no knowledge, 0/6. But a rule stored in a skill was lost on an unrelated task (0/3), and the subagent took twice as long. Ends with a copya</summary>
-    <author><name>Viktor Tr</name></author>
-    <category term="llm"/>
   </entry>
 </feed>
